@@ -1,0 +1,13 @@
+Overloading:
+-> methods have same name, different parameters
+-> occurs in same class
+-> return types might be same or different
+-> promotes compile time polymorphism
+
+
+Overriding:
+-> methods will have same name and same parameters
+-> occurs between parent and child class (inherited).
+-> return types must be same as parent class or it can be co-varient
+-> promotes runtime polymorphism
+
